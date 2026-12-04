@@ -18,3 +18,5 @@ site/
 !.dev.vars.example
 .env*
 !.env.example
+
+.DS_STORE
